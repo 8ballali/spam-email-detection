@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+nltk==3.8.1
+wordcloud
+scikit-learn
+seaborn
+xgboost
+Jinja2
